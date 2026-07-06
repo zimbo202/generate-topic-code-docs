@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate Topic Code Docs"
+  short_description: "Generate auditable topic code documentation"
+  default_prompt: "Use $generate-topic-code-docs to create an auditable Markdown code document for this topic."
